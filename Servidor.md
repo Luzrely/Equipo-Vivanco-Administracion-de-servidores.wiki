@@ -1,0 +1,1 @@
+Un servidor es un ordenador u otro tipo de dispositivo que suministra una información requerida por unos clientes (que pueden ser personas, o también pueden ser otros dispositivos como ordenadores, móviles, impresoras, etc.). La información que puede transmitir es múltiple y variada, desde archivos de texto, imagen o vídeo y hasta programas informáticos, base de datos, etc.
